@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://grokbot.best/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://grokbot.best/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://grokbot.best/about.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/contact.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/privacy.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/terms.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/disclaimer.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/credits.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://grokbot.best/methodology.html</loc><lastmod>2026-12-14</lastmod><priority>0.5</priority></url>
 </urlset>
