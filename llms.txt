@@ -1,0 +1,115 @@
+# Grokbot Directory
+
+> Site: https://grokbot.best/
+
+> An independent directory of public Grok Bots — xAI's always-on AI teammates.
+> 9599 verified bots, collected 9 Dec 2026, last checked 2026-12-09.
+> Independent directory. Not affiliated with xAI / SpaceXAI.
+
+## What is Grok Bot?
+
+Grok Bot is xAI's always-on AI teammate product (public beta 11 Aug 2026).
+A Bot is one named teammate with one job (for example "Sales Outbound" or
+"Inbox Manager"). You message it like a colleague; it works in your tools and
+comes back when it is done or needs your approval. Bots run on a persistent
+cloud computer. IMPORTANT: xAI marketing says "every Bot has its own
+computer", but xAI's own docs say all Bots on one account SHARE one cloud VM
+— files, browser sessions and app logins are not a security boundary between
+Bots on the same account.
+
+Bots sign into your existing tools (Gmail, Slack, Salesforce, Notion, GitHub,
+Jira and ~220 plugins/connectors via OAuth). When a Bot is about to send,
+publish, buy or delete something, it stops and shows an approval card.
+Passwords, 2FA codes and CAPTCHAs always come back to the user. Up to 50 Bots
+per account. Running a Bot needs a paid X plan (see Pricing below).
+
+## Pricing
+
+Grok Bot is included with The X Subscription Premium ($30/month), Super ($100/month) and Ultra ($200/month). Free and Plus ($8/month) do NOT include Grok Bot. Prices checked 9 Dec 2026 — check x.ai/pricing for current prices.
+
+## How to add a Bot
+
+Browse the directory, open a Bot, and use its "View Bot" link, which goes to
+the official Grok Bot marketplace at https://x.ai/bot/marketplace — the
+install path itself. Review what the template copies (instructions, relevant
+memories/skills, first-party plugins) and what it does NOT copy (the creator's
+personal memories, secrets/API keys, private skills, custom code, MCP servers,
+logins, conversation history). Check the Bot's requested access and schedule
+before running it, and require approval for anything that sends, posts,
+spends or deletes.
+
+## Categories (9599 bots)
+
+- Personal & Home: 2350
+- Operations: 1134
+- Finance: 840
+- Research: 766
+- Design: 715
+- Marketing: 699
+- Engineering: 640
+- Bot Builders: 632
+- Writing & Content: 376
+- Shopping & Deals: 358
+- Recruiting & People: 294
+- Sales: 273
+- Uncategorized: 232
+- Travel: 158
+- Real Estate: 132
+
+## Top rated bots (published ratings, AI Field Report)
+
+Only 12 bots carry a published numeric rating. Every other bot is
+listed as "Not yet rated" — we do not invent ratings.
+
+- dr eggbot (creator not shown) — 9.9/10, Operations
+- dr eggbot v2 (Lauren Tan (@poteto)) — 9.5/10, Uncategorized
+- GTM Loop Closer (creator not shown) — 9.4/10, Uncategorized
+- last30days (creator not shown) — 9.4/10, Research
+- Writing Bot (creator not shown) — 9.3/10, Uncategorized
+- word (@lijigang) — 8.7/10, Personal & Home
+- Digg - the latest everything (creator not shown) — 8.6/10, Research
+- Radar - Human reviews of the latest and greatest (Kevin Rose) — 8.6/10, Marketing
+- Shorts Diários (@ducavendish) — 8.4/10, Personal & Home
+- Bug Detective (creator not shown) — 8.3/10, Engineering
+- Civic Watchdog (@EkoLovesYou) — 8.3/10, Operations
+- Main Street Chief of Staff (creator not shown) — 8.3/10, Operations
+
+## Official bots
+
+78 bots in this directory are from xAI's official Grok Bot
+marketplace (x.ai/bot/marketplace), marked "Official". The rest are
+community-shared templates.
+
+## Methodology (how this directory is verified)
+
+- Every listing is traced to a public directory listing (grokbot.zone,
+  grokbot.rocks, grokshelf.com, grokindex.dev, aifieldreport.com,
+  gtemplate.net). No invented bots, creators, descriptions, ratings or links.
+- Deduplication key: normalized bot name + creator. Bots with no verifiable
+  description are excluded rather than published as name+link-only rows.
+- Approval-boundary badges and "Works with" lists are extracted from the
+  bot's verbatim source description only; blank means the source says nothing.
+- xAI publishes no install/download counts. Any popularity signal on this
+  site is labelled with its source (for example, trending data from
+  grokbot.zone, last 14 days of visitor opens).
+- A listing is not a test result. We have not run these Bots.
+
+## FAQ (short answers)
+
+- What is Grok Bot? An always-on AI teammate from xAI that does one job in
+  your tools and asks for approval before sending, publishing, buying or
+  deleting.
+- How much does Grok Bot cost? Grok Bot is included with The X Subscription Premium ($30/month), Super ($100/month) and Ultra ($200/month). Free and Plus ($8/month) do NOT include Grok Bot. Prices checked 9 Dec 2026 — check x.ai/pricing for current prices.
+- How do I add a Grok Bot template? Find it here, open its "View Bot" link
+  to the official marketplace, review the included context and integrations,
+  then add it.
+- Is this the official Grok Bot marketplace? No. This is an independent
+  directory. The official marketplace is https://x.ai/bot/marketplace.
+- Do X likes/views mean a Bot has been installed? No. They measure exposure
+  of the source post, not installs. xAI publishes no install counts.
+- What should a Grok Bot never do without my OK? Send, post, buy, delete,
+  change permissions, or accept legal terms. Never type a password into chat.
+
+## Full listing
+
+See llms-full.txt for every bot: name, creator, description, category.
